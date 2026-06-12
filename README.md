@@ -1,2 +1,13 @@
-# AP-Assignments
-Repo consisting of advanced programming programs for the competition of B. Tech 4th sem. Each assignment is maintained in its own branch (Assignment-1 to Assignment-19) with the corresponding problem statement and solution documented in the branch README.
+# Assignment 1
+
+## Question
+
+Write a C program to analyze time complexities in constant time, linear time and quadratic time. Increase the size of input to check the time consumed.
+
+## Language Used
+
+C
+
+## Topic
+
+Time Complexity Analysis
