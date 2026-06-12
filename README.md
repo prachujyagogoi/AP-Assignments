@@ -1,2 +1,13 @@
-# AP-Assignments
-Repo consisting of advanced programming programs for the competition of B. Tech 4th sem. Each assignment is maintained in its own branch (Assignment-1 to Assignment-19) with the corresponding problem statement and solution documented in the branch README.
+# Assignment 2
+
+## Question
+
+Write a C program for three different operations as stated in question 1 to analyze the space complexity.
+
+## Language Used
+
+C
+
+## Topic
+
+Space Complexity Analysis
