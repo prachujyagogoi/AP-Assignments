@@ -1,2 +1,21 @@
-# AP-Assignments
-Repo consisting of advanced programming programs for the competition of B. Tech 4th sem. Each assignment is maintained in its own branch (Assignment-1 to Assignment-19) with the corresponding problem statement and solution documented in the branch README.
+# Assignment 3
+
+## Question
+
+Write a Java program using ArrayList to store book titles. Add at least 5 books and search for books whose title contains a given word.
+
+## Language Used
+
+Java
+
+## Topic
+
+ArrayList and String Searching
+
+## Concepts Used
+
+- ArrayList
+- String handling
+- Looping
+- Case-insensitive search
+- User input
